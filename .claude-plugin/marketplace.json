@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "uizze",
-      "source": "./",
+      "source": "./plugins/claude-directory",
       "description": "UI design that stands out",
       "version": "1.4.0",
       "author": {
